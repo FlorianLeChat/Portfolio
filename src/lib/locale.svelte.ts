@@ -1,9 +1,11 @@
-import { baseLocale,
+import {
+    baseLocale,
     getLocale,
     locales,
     overwriteGetLocale,
     getTextDirection,
-    type Locale } from "#lib/locales/runtime.js";
+    type Locale
+} from "#lib/locales/runtime.js";
 
 // Pinned to the base locale until `revealLocale()`: the prerender is English, and hydrating it with
 // French text would leave every attribute in English.
