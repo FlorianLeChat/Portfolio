@@ -15,12 +15,14 @@
     import Footer from "#lib/components/Footer.svelte";
     import Header from "#lib/components/Header.svelte";
     import ScrollTop from "#lib/components/ScrollTop.svelte";
-    import { PUBLIC_VERSION,
+    import {
+        PUBLIC_VERSION,
         PUBLIC_ANALYTICS_ENABLED,
         PUBLIC_ANALYTICS_ENDPOINT,
         PUBLIC_ANALYTICS_PROJECT_ID,
         PUBLIC_ANALYTICS_RESPECT_DNT,
-        PUBLIC_ANALYTICS_ENVIRONMENT } from "$app/env/public";
+        PUBLIC_ANALYTICS_ENVIRONMENT
+    } from "$app/env/public";
     import { currentLocale, revealLocale } from "#lib/locale.svelte.ts";
 
     let { children } = $props();
