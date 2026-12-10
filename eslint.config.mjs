@@ -7,7 +7,7 @@ import stylistic from "@stylistic/eslint-plugin";
 
 export default defineConfig(
     {
-        ignores: [ "**/app.d.ts", ".svelte-kit/**", "build/**" ]
+        ignores: [ "**/app.d.ts", ".svelte-kit/**", "build/**", "src/lib/locales/**" ]
     },
     eslint.configs.recommended,
     tslint.configs.strict,
