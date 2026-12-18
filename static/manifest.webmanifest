@@ -8,6 +8,11 @@
     "background_color": "#fafaff",
     "icons": [
         {
+            "src": "assets/favicons/favicon.svg",
+            "type": "image/svg+xml",
+            "sizes": "any"
+        },
+        {
             "src": "assets/favicons/16x16.webp",
             "type": "image/webp",
             "sizes": "16x16"

@@ -1,4 +1,4 @@
-# 📚 Portfolio
+# 🖼️ Portfolio
 
 ![HTML](.gitlab/badges/html.svg)
 ![CSS](.gitlab/badges/css.svg)
