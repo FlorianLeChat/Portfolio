@@ -30,9 +30,10 @@
     {
         width: 100%;
         display: block;
-        object-fit: contain;
+        object-fit: cover;
         transition: transform calc( var(--duration) * 3 ) var(--ease);
         aspect-ratio: 16 / 10;
+        object-position: top;
     }
 
     @media (hover: hover) and (pointer: fine)
