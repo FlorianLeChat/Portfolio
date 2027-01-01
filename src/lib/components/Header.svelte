@@ -126,7 +126,7 @@
     </a>
 
     <nav aria-label={m.landing_header_landmark()}>
-        <ul id="navigation-menu" class:show={showMenu}>
+        <ul id="navigation-menu" class={{ show: showMenu }}>
             <li>
                 <a href="#projects" onclick={closeMenu} aria-current={active === "projects" ? "true" : undefined}>{m.landing_header_projects()}</a>
             </li>
