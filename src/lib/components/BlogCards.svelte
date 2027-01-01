@@ -60,7 +60,7 @@
     {#if posts.length > 0}
         <ul>
             {#each posts as post ( post.link )}
-                {@const language = post.lang ? foreignLanguage( post.lang ) : ""}
+                {const language = $derived( post.lang ? foreignLanguage( post.lang ) : "" );}
 
                 <li lang={language ? post.lang : undefined}>
                     {#if post.image && !broken.includes( post.image )}

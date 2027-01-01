@@ -60,7 +60,7 @@
 </script>
 
 {#if commit}
-    {@const SourceIcon = SOURCE_ICONS[ commit.source ]}
+    {const SourceIcon = $derived( SOURCE_ICONS[ commit.source ] );}
 
     <aside aria-labelledby="latest-commit">
         <p id="latest-commit">
